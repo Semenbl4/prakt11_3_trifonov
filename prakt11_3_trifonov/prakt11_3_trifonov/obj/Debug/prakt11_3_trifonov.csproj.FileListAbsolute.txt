@@ -1,0 +1,11 @@
+C:\Users\st305a05\OneDrive\Рабочий стол\Трифонов ПР-21\prakt11_3_trifonov\bin\Debug\prakt11_3_trifonov.exe.config
+C:\Users\st305a05\OneDrive\Рабочий стол\Трифонов ПР-21\prakt11_3_trifonov\bin\Debug\prakt11_3_trifonov.exe
+C:\Users\st305a05\OneDrive\Рабочий стол\Трифонов ПР-21\prakt11_3_trifonov\bin\Debug\prakt11_3_trifonov.pdb
+C:\Users\st305a05\OneDrive\Рабочий стол\Трифонов ПР-21\prakt11_3_trifonov\obj\Debug\prakt11_3_trifonov.csproj.AssemblyReference.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\Трифонов ПР-21\prakt11_3_trifonov\obj\Debug\prakt11_3_trifonov.csproj.SuggestedBindingRedirects.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\Трифонов ПР-21\prakt11_3_trifonov\obj\Debug\prakt11_3_trifonov.Form1.resources
+C:\Users\st305a05\OneDrive\Рабочий стол\Трифонов ПР-21\prakt11_3_trifonov\obj\Debug\prakt11_3_trifonov.Properties.Resources.resources
+C:\Users\st305a05\OneDrive\Рабочий стол\Трифонов ПР-21\prakt11_3_trifonov\obj\Debug\prakt11_3_trifonov.csproj.GenerateResource.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\Трифонов ПР-21\prakt11_3_trifonov\obj\Debug\prakt11_3_trifonov.csproj.CoreCompileInputs.cache
+C:\Users\st305a05\OneDrive\Рабочий стол\Трифонов ПР-21\prakt11_3_trifonov\obj\Debug\prakt11_3_trifonov.exe
+C:\Users\st305a05\OneDrive\Рабочий стол\Трифонов ПР-21\prakt11_3_trifonov\obj\Debug\prakt11_3_trifonov.pdb
